@@ -1,34 +1,24 @@
 const Services_Data = [
     {
-        s_no:"01",
-        s_name:"Web design",
-        s_desc:"Web development is the process of building, programming..."
+        s_no: "01",
+        s_name: "Personal & academic websites",
+        s_desc: "A professional site for lecturers, researchers and consultants: profile, career, publications and contact, as I built for Dr James Kintu and Dr Tom Alfred Wanyakala."
     },
     {
-        s_no:"02",
-        s_name:"Graphics design",
-        s_desc:"Web development is the process of building, programming..."
+        s_no: "02",
+        s_name: "Business & shop websites",
+        s_desc: "A site that shows your products or services and brings customers to you, like the Artisan Fusion gallery and the EOS Limitless Pictures studio site."
     },
     {
-        s_no:"03",
-        s_name:"Social media",
-        s_desc:"Web development is the process of building, programming..."
+        s_no: "03",
+        s_name: "Website updates & fixes",
+        s_desc: "Fixing a broken build, refreshing an old design, making a site work on phones, or putting it live on Netlify."
     },
     {
-        s_no:"04",
-        s_name:"App design",
-        s_desc:"Web development is the process of building, programming..."
-    },
-    {
-        s_no:"05",
-        s_name:"Digital marketing",
-        s_desc:"Web development is the process of building, programming..."
-    },
-    {
-        s_no:"06",
-        s_name:"Content writing",
-        s_desc:"Web development is the process of building, programming..."
+        s_no: "04",
+        s_name: "Research support",
+        s_desc: "Research assistance, data analysis, slides and document editing for students, lecturers and research teams."
     },
 ]
- 
+
 export default Services_Data;

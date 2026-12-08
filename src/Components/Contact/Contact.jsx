@@ -27,7 +27,10 @@ const Contact = () => {
         }).then((res) => res.json());
     
         if (res.success) {
-          alert(res.message);
+          alert("Thank you! Your message has been sent.");
+          event.target.reset();
+        } else {
+          alert("Sorry, the message did not send. Please email me instead.");
         }
       };
     
@@ -42,16 +45,16 @@ const Contact = () => {
                 <div className="contact-left">
                     <h1>Let's talk</h1>
                     <p>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Lorem ipsum dolor sit amet, consectetur adipisicing elit. 
+                        Need a website, an update to your current site, or help with research work? Send me a message here or reach me by email or phone, and I'll get back to you.
                     </p>
                     <div className="contact-details">
                         <div className="contact-detail">
                             <img src={mail_icon} alt="" />
-                            <p>marktyson@gmail.com</p>
+                            <p>marktyson799@gmail.com</p>
                         </div>
                         <div className="contact-detail">
                             <img src={call_icon} alt="" />
-                            <p>0775365721</p>
+                            <p>0752 953 591</p>
                         </div>
                         <div className="contact-detail">
                             <img src={location_icon} alt="" />
@@ -60,12 +63,12 @@ const Contact = () => {
                     </div>
                 </div>
                 <form onSubmit={onSubmit} className="contact-right">
-                    <label htmlFor="">Your Name:</label>
-                   <input type="text" placeholder='Enter your name' name='name'/>
-                   <label htmlFor="">Your Email:</label>
-                   <input type="text" placeholder='Enter your email' name='email'/>
-                   <label htmlFor="">Write your message here:</label>
-                   <textarea name="message" rows='8' placeholder='Enter your message'></textarea>
+                    <label htmlFor="name">Your Name:</label>
+                   <input id="name" type="text" placeholder='Enter your name' name='name' required/>
+                   <label htmlFor="email">Your Email:</label>
+                   <input id="email" type="email" placeholder='Enter your email' name='email' required/>
+                   <label htmlFor="message">Write your message here:</label>
+                   <textarea id="message" required name="message" rows='8' placeholder='Enter your message'></textarea>
                    <button className="contact-submit" type='submit'>Submit Now</button>
 
 
