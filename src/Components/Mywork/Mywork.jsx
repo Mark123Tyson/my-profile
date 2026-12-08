@@ -12,14 +12,19 @@ const Mywork = () => {
         <img src={theme_pattern} alt="" />
       </div>
       <div className="mywork-container">
-        {mywork_data.map((work, index) => (
-          <img key={index} src={work.w_img} alt="" />
+        {mywork_data.map((work) => (
+          <a className="mywork-card" key={work.w_no} href={work.w_link} target="_blank" rel="noreferrer">
+            <img src={work.w_img} alt={`Screenshot of ${work.w_name}`} />
+            <h3>{work.w_name}</h3>
+            <p>{work.w_desc}</p>
+            <span>{work.w_tech}</span>
+          </a>
         ))}
       </div>
-      <div className="mywork-showmore">
-        <p>Show More</p>
+      <a className="mywork-showmore" href="https://github.com/Mark123Tyson" target="_blank" rel="noreferrer">
+        <p>More on GitHub</p>
         <img src={arrow_icon} alt="" />
-      </div>
+      </a>
     </div>
   );
 };

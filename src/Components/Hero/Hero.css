@@ -75,7 +75,7 @@
     }
 
     .hero p{
-        width: 60%;
+        width: 85%;
         font-size: 18px;
         line-height: 32px;
         margin: 10px 0;
@@ -87,13 +87,20 @@
         margin-bottom: 50px;
     }
 
+    .hero-section{
+        gap: 14px;
+        font-size: 17px;
+    }
+
     .hero-connect{
-        padding: 20px 30px;
+        padding: 16px 24px;
         border-radius: 40px;
+        white-space: nowrap;
     }
 
     .hero-resume{
-        padding: 20px 50px;
+        padding: 16px 24px;
         border-radius: 40px;
+        white-space: nowrap;
     }
 }

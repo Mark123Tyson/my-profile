@@ -1,41 +1,41 @@
-import project1_img from '../assets/project_1.svg'
-import project2_img from '../assets/project_2.svg'
-import project3_img from '../assets/project_3.svg'
-import project4_img from '../assets/project_4.svg'
-import project5_img from '../assets/project_5.svg'
-import project6_img from '../assets/project_6.svg'
+import aag_img from './work/aag.jpg'
+import eos_img from './work/eos.jpg'
+import kintu_img from './work/kintu.jpg'
+import tom_img from './work/tom.jpg'
 
 const mywork_data = [
     {
-        w_no:1,
-        w_name:"Web design",
-        w_img:project1_img
+        w_no: 1,
+        w_name: "Artisan Fusion — Anne's art gallery",
+        w_desc: "Online gallery and shop for handmade tyre furniture, decorated bottles, bead bags and jewellery, with a shop menu, cart and WhatsApp ordering.",
+        w_tech: "React · React Router · Vercel",
+        w_img: aag_img,
+        w_link: "https://anns-art-gallery.vercel.app",
     },
     {
-        w_no:2,
-        w_name:"Web design",
-        w_img:project2_img
+        w_no: 2,
+        w_name: "EOS Limitless Pictures (sample)",
+        w_desc: "A site I designed and built for a photography and videography studio, with services, gallery, about and contact pages. Now kept as a sample of my work.",
+        w_tech: "React · Firebase · Vercel",
+        w_img: eos_img,
+        w_link: "https://eos-app-iota.vercel.app",
     },
     {
-        w_no:3,
-        w_name:"Web design",
-        w_img:project3_img
+        w_no: 3,
+        w_name: "Dr James Kintu",
+        w_desc: "Academic profile site for a governance and development researcher: experience, research, publications and contact.",
+        w_tech: "React · Vercel",
+        w_img: kintu_img,
+        w_link: "https://jamebskintu.vercel.app",
     },
     {
-        w_no:4,
-        w_name:"Web design",
-        w_img:project4_img
-    },
-    {
-        w_no:5,
-        w_name:"Web design",
-        w_img:project5_img
-    },
-    {
-        w_no:6,
-        w_name:"Web design",
-        w_img:project6_img
+        w_no: 4,
+        w_name: "Dr Tom Alfred Wanyakala",
+        w_desc: "Profile site for a public-policy lecturer and governance consultant: expertise, career, education and publications.",
+        w_tech: "React · Vite · Vercel",
+        w_img: tom_img,
+        w_link: "https://tomalfredw.vercel.app",
     },
 ]
- 
+
 export default mywork_data;
