@@ -15,7 +15,8 @@ const roles = [
   {
     title: 'Research Assistant',
     who: 'Dr James Kintu (PhD)',
-    context: "Doctoral research on climate–food governance in Uganda's Busoga region (PhD, University of Massachusetts Boston, 2026). I am named in the published dissertation.",
+    context: "PhD research in Global Governance and Human Security at the University of Massachusetts Boston (awarded 2026): a qualitative case study of climate change, sugarcane expansion and food security in Busoga, drawing on key informant interviews and focus groups. I am named in the published dissertation.",
+    link: { label: 'Read the dissertation on ScholarWorks', href: 'https://scholarworks.umb.edu/doctoral_dissertations/1210' },
     duties: [
       'Analysed research data',
       'Edited and proofread chapters of the dissertation',
@@ -57,6 +58,9 @@ const Research = () => {
             <ul>
               {r.duties.map((d) => <li key={d}>{d}</li>)}
             </ul>
+            {r.link && (
+              <a className="research-link" href={r.link.href} target="_blank" rel="noreferrer">{r.link.label} ↗</a>
+            )}
           </div>
         ))}
       </div>

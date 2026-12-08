@@ -122,3 +122,14 @@
         padding: 22px;
     }
 }
+
+.research-link {
+    color: #df8908;
+    font-size: 16px;
+    text-decoration: none;
+    margin-top: auto;
+}
+
+.research-link:hover {
+    text-decoration: underline;
+}
