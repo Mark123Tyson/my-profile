@@ -3,8 +3,8 @@
 <text x="0" y="45" font-family="Outfit, Arial, sans-serif" font-size="42" font-weight="700" fill="white" letter-spacing="-1">Mark</text>
 <defs>
 <linearGradient id="paint0_linear_2205_14" x1="219.1" y1="39.9983" x2="202.599" y2="91.4037" gradientUnits="userSpaceOnUse">
-<stop stop-color="#DF8908"/>
-<stop offset="1" stop-color="#B415FF"/>
+<stop stop-color="#FF4D5A"/>
+<stop offset="1" stop-color="#C1121F"/>
 </linearGradient>
 </defs>
 </svg>
