@@ -28,7 +28,7 @@ const Research = () => {
       </div>
 
 
-      <p className="research-note">See my research roles under <a href="#experience">Experience</a>. Other work is listed in my CV.</p>
+      <p className="research-note">See my research roles under <a href="#experience">My Roles</a>. More is listed in my CV.</p>
     </div>
   )
 }

@@ -9,10 +9,9 @@ const entries = [
     title: 'Freelance Web Developer',
     who: 'Self-employed, Kampala',
     points: [
-      "Designed and built profile websites for Dr James Kintu and Dr Tom Alfred Wanyakala",
-      "Built Artisan Fusion, an online gallery and shop for Anne's handmade art",
-      'Built a studio website for EOS Limitless Pictures, now kept as a sample',
-      'Host and update client sites on Vercel and Netlify',
+      'Design and build websites for academics, artists and small businesses',
+      'Host, update and fix client sites on Vercel and Netlify',
+      'Selected work includes sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see My Work below)',
     ],
   },
   {
@@ -42,7 +41,7 @@ const Experience = () => {
   return (
     <div id='experience' className='experience'>
       <div className="experience-title">
-        <h1>Experience</h1>
+        <h1>My Roles</h1>
         <img src={theme_pattern} alt="" />
       </div>
 
@@ -64,7 +63,7 @@ const Experience = () => {
         ))}
       </ol>
 
-      <p className="experience-note">Other work is listed in my CV. References are available on request.</p>
+      <p className="experience-note">More of my work is listed in my CV. References are available on request.</p>
     </div>
   )
 }
