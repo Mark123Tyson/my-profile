@@ -1,13 +1,12 @@
 import React from 'react';
 import './Footer.css';
-import footer_logo from '../../assets/footer_logo.svg';
 
 const Footer = () => {
     return (
         <div className='footer'>
             <div className="footer-top">
                 <div className="footer-top-left">
-                    <img src={footer_logo} alt="Mark Tyson" />
+                    <p className="footer-logo">MARK<span className="logo-dot">.</span>TYSON</p>
                     <p>Web developer and Computer Science student in Kampala, Uganda. I build React websites for academics, artists and small businesses.</p>
                 </div>
             </div>

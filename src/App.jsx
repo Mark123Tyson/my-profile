@@ -9,6 +9,7 @@ import Research from './Components/Research/Research'
 import Mywork from './Components/Mywork/Mywork'
 import Contact from './Components/Contact/Contact'
 import Footer from './Components/Footer/Footer'
+import './theme.css'
 
 
 const App = () => {

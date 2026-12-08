@@ -1,44 +1,49 @@
-
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import './Navbar.css'
-import logo from '../../assets/logo.svg'
-import underline from '../../assets/nav_underline.svg'
 import AnchorLink from 'react-anchor-link-smooth-scroll'
 import menu_open from '../../assets/menu_open.svg'
 import menu_close from '../../assets/menu_close.svg'
 
+const links = [
+  { id: 'home', label: 'Home' },
+  { id: 'about', label: 'About' },
+  { id: 'experience', label: 'My Roles' },
+  { id: 'services', label: 'Services' },
+  { id: 'work', label: 'Work' },
+  { id: 'contact', label: 'Contact' },
+]
+
 const Navbar = () => {
-
   const [menu, setMenu] = useState("home");
+  const [scrolled, setScrolled] = useState(false);
+  const menuRef = useRef();
 
-  const meneRef = useRef();
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
-  const openMenu = () => {
-    meneRef.current.style.right = "0px";
-
-  }
-
-  const closeMenu = () => {
-    meneRef.current.style.right = "-350px";
-    
-  }
-
+  const openMenu = () => { menuRef.current.style.right = "0px"; }
+  const closeMenu = () => { menuRef.current.style.right = "-350px"; }
 
   return (
-    <div className='navbar'>
-      <img src={logo} alt="Mark Tyson" />
-    <img src={menu_open} onClick={openMenu} alt="" className='nav-mob-open'/>
+    <div className={`navbar${scrolled ? ' navbar-scrolled' : ''}`}>
+      <AnchorLink href='#home' className='nav-logo' aria-label="Mark Tyson, home">MARK<span className='logo-dot'>.</span>TYSON</AnchorLink>
+      <img src={menu_open} onClick={openMenu} alt="Open menu" className='nav-mob-open' />
 
-      <ul ref={meneRef} className='nav-menu'>
-      <img className='nav-mob-close' onClick={closeMenu} src={menu_close} alt="" />
-        <li><AnchorLink className='anchor-link' href='#home'><p onClick={() => setMenu("home")}>Home</p></AnchorLink>{menu === "home" ? <img src={underline} alt='' /> : <></>}</li>
-        <li><AnchorLink className='anchor-link' offset={50} href='#about'><p onClick={() => setMenu("about")}>About Me</p></AnchorLink>{menu === "about" ? <img src={underline} alt='' /> : <></>}</li>
-        <li><AnchorLink className='anchor-link' offset={50} href='#services'><p onClick={() => setMenu("services")}>Services</p></AnchorLink>{menu === "services" ? <img src={underline} alt='' /> : <></>}</li>
-        <li><AnchorLink className='anchor-link' offset={50} href='#experience'><p onClick={() => setMenu("experience")}>My Roles</p></AnchorLink>{menu === "experience" ? <img src={underline} alt='' /> : <></>}</li>
-        <li><AnchorLink className='anchor-link' offset={50} href='#work'><p onClick={() => setMenu("work")}>Portfolio</p></AnchorLink>{menu === "work" ? <img src={underline} alt='' /> : <></>}</li>
-        <li><AnchorLink className='anchor-link' offset={50} href='#contact'><p onClick={() => setMenu("contact")}>Contact Me</p></AnchorLink>{menu === "contact" ? <img src={underline} alt='' /> : <></>}</li>
+      <ul ref={menuRef} className='nav-menu'>
+        <img className='nav-mob-close' onClick={closeMenu} src={menu_close} alt="Close menu" />
+        {links.map((l) => (
+          <li key={l.id}>
+            <AnchorLink className={`anchor-link${menu === l.id ? ' active' : ''}`} offset={80} href={`#${l.id}`} onClick={() => { setMenu(l.id); closeMenu(); }}>
+              {l.label}
+            </AnchorLink>
+          </li>
+        ))}
       </ul>
-      <div className='nav-connect'><AnchorLink className='anchor-link' offset={50} href='#contact'>Connect with Me</AnchorLink></div>
+      <AnchorLink className='nav-connect' offset={80} href='#contact'>Hire Me</AnchorLink>
     </div>
   )
 }
