@@ -8,7 +8,8 @@ const skills = [
   { name: 'JAVASCRIPT', level: '45%' },
   { name: 'REACT JS', level: '50%' },
   { name: 'GIT & GITHUB', level: '45%' },
-  { name: 'NETLIFY & FIREBASE', level: '40%' },
+  { name: 'VERCEL, NETLIFY & FIREBASE', level: '40%' },
+  { name: 'DATA ANALYSIS & RESEARCH', level: '50%' },
 ]
 
 const About = () => {
@@ -26,8 +27,8 @@ const About = () => {
 
         <div className="about-right">
           <div className="about-para">
-            <p>I'm a BSc Computer Science student and a freelance web developer. I build websites with React and host them on Netlify, and I have designed and built sites for two university lecturers, a handmade-art business and a photography studio.</p>
-            <p>Alongside web work I support research: I have worked as a research assistant on doctoral research and as an assistant to a public-policy lecturer, preparing slides, helping with interviews and editing documents.</p>
+            <p>I'm a BSc Computer Science student and a freelance web developer. I build websites with React and host them on Vercel and Netlify. I have built sites for two university lecturers and a handmade-art business, plus a photography studio site I keep as a sample.</p>
+            <p>Alongside web work I do research and analysis: I have worked as a research assistant on doctoral research and as an assistant to a public-policy lecturer, analysing data, preparing slides, helping with interviews and editing documents.</p>
           </div>
 
           <div className="about-skills">
@@ -44,12 +45,12 @@ const About = () => {
       <div className="about-achievements">
         <div className="about-achievement">
           <h1>4</h1>
-          <p>CLIENT WEBSITES BUILT</p>
+          <p>WEBSITES BUILT</p>
         </div>
         <hr />
         <div className="about-achievement">
-          <h1>React</h1>
-          <p>MY MAIN TOOL</p>
+          <h1>2</h1>
+          <p>RESEARCH ASSISTANT ROLES</p>
         </div>
         <hr />
         <div className="about-achievement">
