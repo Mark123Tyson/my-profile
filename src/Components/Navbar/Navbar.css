@@ -15,7 +15,7 @@
 .nav-connect{
    padding: 20px 40px;
    border-radius: 50px;
-   background: linear-gradient(267deg, #DA7C25 0.36%, #B923E1 102.06%);
+   background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
    font-size: 22px;
    cursor: pointer;
    transition: 0.5s;
@@ -76,7 +76,7 @@
         align-items: start;
         top: 0;
         gap: 30px;
-        background-color: #1F0016;
+        background-color: #071428;
         width: 350px;
         height: 100%;
         z-index: 2;

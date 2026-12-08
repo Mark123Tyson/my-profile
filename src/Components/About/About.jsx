@@ -3,13 +3,10 @@ import './About.css'
 import theme_pattern from '../../assets/theme_pattern.svg'
 import profile_img1 from '../../assets/profile_img1.jpg'
 
-const skills = [
-  { name: 'HTML & CSS', level: '55%' },
-  { name: 'JAVASCRIPT', level: '45%' },
-  { name: 'REACT JS', level: '50%' },
-  { name: 'GIT & GITHUB', level: '45%' },
-  { name: 'VERCEL, NETLIFY & FIREBASE', level: '40%' },
-  { name: 'DATA ANALYSIS & RESEARCH', level: '50%' },
+const skillGroups = [
+  { label: 'Web', items: ['HTML & CSS', 'JavaScript', 'React', 'React Router', 'Vite'] },
+  { label: 'Tools', items: ['Git & GitHub', 'Vercel', 'Netlify', 'Firebase'] },
+  { label: 'Research', items: ['Data analysis', 'Interviews & surveys', 'Editing & proofreading', 'Presentation slides'] },
 ]
 
 const About = () => {
@@ -27,15 +24,17 @@ const About = () => {
 
         <div className="about-right">
           <div className="about-para">
-            <p>I'm a BSc Computer Science student and a freelance web developer. I build websites with React and host them on Vercel and Netlify. I have built sites for two university lecturers and a handmade-art business, plus a photography studio site I keep as a sample.</p>
-            <p>Alongside web work I do research and analysis: I have worked as a research assistant on doctoral research and as an assistant to a public-policy lecturer, analysing data, preparing slides, helping with interviews and editing documents.</p>
+            <p>I'm a BSc Computer Science student and a freelance web developer. I build websites with React and host them on Vercel and Netlify. I design and build sites for academics and researchers, artists and small businesses, from the first idea to a live website.</p>
+            <p>Alongside web work I do research and analysis: I work as a research assistant, supporting doctoral and policy research with data analysis, interviews, slides and editing.</p>
           </div>
 
           <div className="about-skills">
-            {skills.map((s) => (
-              <div className="about-skill" key={s.name}>
-                <p>{s.name}</p>
-                <hr style={{ width: s.level }} />
+            {skillGroups.map((g) => (
+              <div className="about-skill-group" key={g.label}>
+                <h4>{g.label}</h4>
+                <div className="about-tags">
+                  {g.items.map((t) => <span className="about-tag" key={t}>{t}</span>)}
+                </div>
               </div>
             ))}
           </div>
@@ -44,13 +43,13 @@ const About = () => {
 
       <div className="about-achievements">
         <div className="about-achievement">
-          <h1>4</h1>
-          <p>WEBSITES BUILT</p>
+          <h1>Web</h1>
+          <p>DEVELOPER</p>
         </div>
         <hr />
         <div className="about-achievement">
-          <h1>2</h1>
-          <p>RESEARCH ASSISTANT ROLES</p>
+          <h1>Research</h1>
+          <p>&amp; DATA ANALYSIS</p>
         </div>
         <hr />
         <div className="about-achievement">

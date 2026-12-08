@@ -39,7 +39,7 @@
 .contact-left h1{
     font-size: 80px;
     font-weight: 700;
-    background: linear-gradient(270deg, #DF8908 80%, #B415FF 100%);
+    background: linear-gradient(90deg, #60a5fa 0%, #bfdbfe 100%);
     -webkit-background-clip: next;
     background-clip: text;
     -webkit-text-fill-color:transparent;
@@ -48,7 +48,7 @@
 
 .contact-left p{
     max-width: 550px;
-    color: #D8D8D8;
+    color: #c9d6ea;
     font-size: 20px;
     line-height: 35px;
 }
@@ -57,7 +57,7 @@
     display: flex;
     flex-direction: column;
     gap: 30px;
-    color: #D8D8D8;
+    color: #c9d6ea;
     font-size:22px ;
 }
 .contact-detail{
@@ -85,8 +85,8 @@ gap: 30px;
     height: 78px;
     padding-left: 20px;
     border-radius: 4px;
-    background: #32323c;
-    color: #A0A0A0;
+    background: #10284d;
+    color: #9fb3d1;
     font-family: Outfit;
     font-size: 20px;
 }
@@ -95,8 +95,8 @@ gap: 30px;
     border: none;
     padding: 25px;
     border-radius: 4px;
-    background: #32323c;
-    color: #A0A0A0;
+    background: #10284d;
+    color: #9fb3d1;
     font-family: Outfit;
     font-size: 20px;
 }
@@ -106,7 +106,7 @@ gap: 30px;
     border: none;
     color: white;
     border-radius: 50px;
-    background:linear-gradient(264deg, #DF8908 -5.05%, #B415FF 106.28%);
+    background:linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
     font-size: 22px;
     padding: 20px 60px;
     margin-bottom: 50px;
