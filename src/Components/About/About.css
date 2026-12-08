@@ -176,3 +176,30 @@ a.bout-skill p{
         font-size: 16px;  
     }
 }
+.about-skill-group h4 {
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: #9fb3d1;
+    margin-bottom: 12px;
+}
+
+.about-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.about-tag {
+    padding: 8px 16px;
+    border: 1px solid #2a4a7a;
+    border-radius: 999px;
+    background: #10284d;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.about-tag:hover {
+    border-color: #e63946;
+}

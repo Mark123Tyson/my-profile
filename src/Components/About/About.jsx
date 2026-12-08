@@ -3,13 +3,10 @@ import './About.css'
 import theme_pattern from '../../assets/theme_pattern.svg'
 import profile_img1 from '../../assets/profile_img1.jpg'
 
-const skills = [
-  { name: 'HTML & CSS', level: '55%' },
-  { name: 'JAVASCRIPT', level: '45%' },
-  { name: 'REACT JS', level: '50%' },
-  { name: 'GIT & GITHUB', level: '45%' },
-  { name: 'VERCEL, NETLIFY & FIREBASE', level: '40%' },
-  { name: 'DATA ANALYSIS & RESEARCH', level: '50%' },
+const skillGroups = [
+  { label: 'Web', items: ['HTML & CSS', 'JavaScript', 'React', 'React Router', 'Vite'] },
+  { label: 'Tools', items: ['Git & GitHub', 'Vercel', 'Netlify', 'Firebase'] },
+  { label: 'Research', items: ['Data analysis', 'Interviews & surveys', 'Editing & proofreading', 'Presentation slides'] },
 ]
 
 const About = () => {
@@ -32,10 +29,12 @@ const About = () => {
           </div>
 
           <div className="about-skills">
-            {skills.map((s) => (
-              <div className="about-skill" key={s.name}>
-                <p>{s.name}</p>
-                <hr style={{ width: s.level }} />
+            {skillGroups.map((g) => (
+              <div className="about-skill-group" key={g.label}>
+                <h4>{g.label}</h4>
+                <div className="about-tags">
+                  {g.items.map((t) => <span className="about-tag" key={t}>{t}</span>)}
+                </div>
               </div>
             ))}
           </div>

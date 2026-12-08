@@ -133,3 +133,7 @@
 .research-link:hover {
     text-decoration: underline;
 }
+
+.research-note a {
+    color: #60a5fa;
+}
