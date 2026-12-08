@@ -19,7 +19,7 @@
 }
 
 .hero h1 span{
-    background: linear-gradient(270deg, #df8908 10%, #b415ff 100%);
+    background: linear-gradient(90deg, #60a5fa 0%, #bfdbfe 100%);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
@@ -45,20 +45,20 @@
 .hero-connect{
     padding: 25px 45px;
     border-radius: 50px;
-    background: linear-gradient(264deg, #df8908 -5.09%, #b415ff 106.28%);
+    background: linear-gradient(90deg, #1d4ed8 0%, #3b82f6 100%);
     cursor: pointer;
 }
 .hero-resume{
     padding: 25px;
     border-radius: 50px;
-    border: 2px solid #fff;
+    border: 2px solid #ffffff;
     cursor: pointer;
 }
 .hero-connect:hover{
-    border: 2px solid #fff;
+    border: 2px solid #ffffff;
 }
 .hero-resume:hover{
-    border-color: #b415ff;
+    border-color: #3b82f6;
 }
 
 @media (max-width: 768px) {

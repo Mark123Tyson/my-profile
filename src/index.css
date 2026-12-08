@@ -5,13 +5,16 @@
 }
 
 body{
-  height: 100vh;
-  background: #161513;
+  background: #0a1a33;
   color: #fff;
   font-family: "outfit";
 }
 
 
-html, body {
-  overflow-x: hidden;
+html {
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
 }
