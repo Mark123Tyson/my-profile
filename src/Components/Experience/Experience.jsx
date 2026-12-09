@@ -16,12 +16,13 @@ const entries = [
   },
   {
     when: 'Jun 2025 – present',
-    title: 'Research Assistant',
+    title: 'Research & Personal Assistant',
     who: 'Dr James Kintu (PhD)',
     context: 'PhD research in Global Governance and Human Security, University of Massachusetts Boston (awarded 2026): a qualitative case study of climate change, sugarcane expansion and food security in Busoga. I am named in the published dissertation.',
     points: [
       'Analysed research data',
       'Edited and proofread chapters of the dissertation',
+      'Gave personal assistance alongside the research work',
     ],
     link: { label: 'Read the dissertation on ScholarWorks', href: 'https://scholarworks.umb.edu/doctoral_dissertations/1210' },
   },

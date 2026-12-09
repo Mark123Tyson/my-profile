@@ -31,7 +31,7 @@ const Navbar = () => {
 
   return (
     <div className={`navbar${scrolled ? ' navbar-scrolled' : ''}`}>
-      <AnchorLink href='#home' className='nav-logo' aria-label="Mark Tyson, home">MARK<span className='logo-dot'>.</span>TYSON</AnchorLink>
+      <AnchorLink href='#home' className='nav-logo' aria-label="Mark Tyson, home">Mark Tyson</AnchorLink>
       <img src={menu_open} onClick={openMenu} alt="Open menu" className='nav-mob-open' />
 
       <ul ref={menuRef} className='nav-menu'>
