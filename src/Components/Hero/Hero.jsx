@@ -8,6 +8,18 @@ const Hero = () => {
     <section id='home' className='hero'>
       <div className='hero-bg' style={{ backgroundImage: `url(${profile_img1})` }} aria-hidden="true"></div>
       <div className='hero-shade' aria-hidden="true"></div>
+      <div className='hero-dots' aria-hidden="true"></div>
+
+      <div className='hero-media' aria-hidden="true">
+        <span className='hero-frame'></span>
+        <span className='hero-badge hero-badge-status'><i></i>Available for work</span>
+        <span className='hero-badge hero-badge-role'>
+          <b>Research &amp; Personal Assistant</b>
+          UMass Boston PhD research
+        </span>
+        <span className='hero-badge hero-badge-tools'>NVivo · Excel · React</span>
+        <p className='hero-quote'>“Careful research, clean websites.”</p>
+      </div>
 
       <div className='hero-content'>
         <p className='hero-eyebrow'>Kampala · Uganda</p>
