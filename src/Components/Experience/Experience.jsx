@@ -5,13 +5,13 @@ import theme_pattern from '../../assets/theme_pattern.svg'
 // Leave `when` empty ('') to hide the date on an entry.
 const entries = [
   {
-    when: 'Aug 2026 – present',
+    when: '2025 – present',
     title: 'Freelance Research & Data Analyst',
     who: 'Self-employed, Kampala and remote',
     context: 'Research and data analysis support for postgraduate researchers in Uganda and abroad.',
     points: [
       'Qualitative data analysis for a postgraduate study at the University of Massachusetts Boston: data cleaning, NVivo coding and a findings compendium',
-      'Quantitative data analysis in SPSS for a master\'s research study (2025)',
+      'Quantitative data analysis in SPSS for a master\'s research study',
       'Fieldwork, interview transcription, data analysis and report editing for other postgraduate research projects',
     ],
   },
