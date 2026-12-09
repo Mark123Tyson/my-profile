@@ -4,9 +4,9 @@ import theme_pattern from '../../assets/theme_pattern.svg'
 import profile_img1 from '../../assets/profile_img1.jpg'
 
 const skillGroups = [
+  { label: 'Research', items: ['Data analysis', 'Interviews & surveys', 'Editing & proofreading', 'Presentation slides'] },
   { label: 'Web', items: ['HTML & CSS', 'JavaScript', 'React', 'React Router', 'Vite'] },
   { label: 'Tools', items: ['Git & GitHub', 'Vercel', 'Netlify', 'Firebase'] },
-  { label: 'Research', items: ['Data analysis', 'Interviews & surveys', 'Editing & proofreading', 'Presentation slides'] },
 ]
 
 const About = () => {
@@ -24,8 +24,8 @@ const About = () => {
 
         <div className="about-right">
           <div className="about-para">
-            <p>I'm a BSc Computer Science student and a freelance web developer. I build websites with React and host them on Vercel and Netlify. I design and build sites for academics and researchers, artists and small businesses, from the first idea to a live website.</p>
-            <p>Alongside web work I do research and analysis: I work as a research assistant, supporting doctoral and policy research with data analysis, interviews, slides and editing.</p>
+            <p>I'm a BSc Computer Science student, a research assistant and a freelance web developer. In research, I support doctoral and policy work with data analysis, interviews, presentation slides and editing.</p>
+            <p>Alongside research I build websites with React and host them on Vercel and Netlify, for academics and researchers, artists and small businesses, from the first idea to a live website.</p>
           </div>
 
           <div className="about-skills">
@@ -43,13 +43,13 @@ const About = () => {
 
       <div className="about-achievements">
         <div className="about-achievement">
-          <h1>Web</h1>
-          <p>DEVELOPER</p>
+          <h1>Research</h1>
+          <p>&amp; DATA ANALYSIS</p>
         </div>
         <hr />
         <div className="about-achievement">
-          <h1>Research</h1>
-          <p>&amp; DATA ANALYSIS</p>
+          <h1>Web</h1>
+          <p>DEVELOPER</p>
         </div>
         <hr />
         <div className="about-achievement">

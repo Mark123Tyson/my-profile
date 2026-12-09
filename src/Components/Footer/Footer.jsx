@@ -7,7 +7,7 @@ const Footer = () => {
             <div className="footer-top">
                 <div className="footer-top-left">
                     <p className="footer-logo">MARK<span className="logo-dot">.</span>TYSON</p>
-                    <p>Web developer and Computer Science student in Kampala, Uganda. I build React websites for academics, artists and small businesses.</p>
+                    <p>Research assistant, web developer and Computer Science student in Kampala, Uganda.</p>
                 </div>
             </div>
             <hr />

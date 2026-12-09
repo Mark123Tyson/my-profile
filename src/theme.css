@@ -79,9 +79,9 @@ body {
 }
 
 .about-title::before      { content: "01 — Who I am"; }
-.experience-title::before { content: "02 — Roles"; }
-.services-title::before   { content: "03 — What I offer"; }
-.research-title::before   { content: "04 — Research"; }
+.experience-title::before { content: "03 — Roles"; }
+.services-title::before   { content: "04 — What I offer"; }
+.research-title::before   { content: "02 — Research"; }
 .mywork-title::before     { content: "05 — Portfolio"; }
 .contact-title::before    { content: "06 — Contact"; }
 

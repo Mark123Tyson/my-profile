@@ -5,16 +5,6 @@ import theme_pattern from '../../assets/theme_pattern.svg'
 // Leave `when` empty ('') to hide the date on an entry.
 const entries = [
   {
-    when: '2025 – present',
-    title: 'Freelance Web Developer',
-    who: 'Self-employed, Kampala',
-    points: [
-      'Design and build websites for academics, artists and small businesses',
-      'Host, update and fix client sites on Vercel and Netlify',
-      'Selected work includes sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see My Work below)',
-    ],
-  },
-  {
     when: '',
     title: 'Research Assistant',
     who: 'Dr James Kintu (PhD)',
@@ -33,6 +23,16 @@ const entries = [
       'Prepared presentation slides',
       'Assisted with research interviews in the Greater Kampala Metropolitan Area (GKMA)',
       'Edited documents and gave general personal and administrative support',
+    ],
+  },
+  {
+    when: '2025 – present',
+    title: 'Freelance Web Developer',
+    who: 'Self-employed, Kampala',
+    points: [
+      'Design and build websites for academics, artists and small businesses',
+      'Host, update and fix client sites on Vercel and Netlify',
+      'Selected work includes sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see My Work below)',
     ],
   },
 ]

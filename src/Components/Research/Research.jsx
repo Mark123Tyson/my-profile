@@ -21,7 +21,7 @@ const Research = () => {
       </div>
 
       <div className="research-intro">
-        <p>Besides building websites, I support students, lecturers and research teams with research and analysis work:</p>
+        <p>I support students, lecturers and research teams with research and analysis work:</p>
         <ul>
           {whatIDo.map((item) => <li key={item}>{item}</li>)}
         </ul>

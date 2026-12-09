@@ -7,6 +7,7 @@ import menu_close from '../../assets/menu_close.svg'
 const links = [
   { id: 'home', label: 'Home' },
   { id: 'about', label: 'About' },
+  { id: 'research', label: 'Research' },
   { id: 'experience', label: 'My Roles' },
   { id: 'services', label: 'Services' },
   { id: 'work', label: 'Work' },
