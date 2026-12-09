@@ -43,7 +43,7 @@ const entries = [
     points: [
       'Design and build websites for academics, artists and small businesses',
       'Host, update and fix client sites on Vercel and Netlify',
-      'Selected work includes sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see My Work below)',
+      'Selected work includes my own research platform, The Convergence Chronicles, and sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see Selected Work below)',
     ],
   },
 ]

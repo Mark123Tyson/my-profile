@@ -2,8 +2,17 @@ import aag_img from './work/aag.jpg'
 import eos_img from './work/eos.jpg'
 import kintu_img from './work/kintu.jpg'
 import tom_img from './work/tom.jpg'
+import chronicles_img from './work/chronicles.jpg'
 
 const mywork_data = [
+    {
+        w_no: 0,
+        w_name: "The Convergence Chronicles",
+        w_desc: "My own research-publishing platform for long-form study documents and their sources: reader accounts, comments and likes, search, a glossary, and an admin editor with Word import.",
+        w_tech: "React · Supabase · TipTap · Vercel",
+        w_img: chronicles_img,
+        w_link: "https://my-blog-app-eight-plum.vercel.app",
+    },
     {
         w_no: 1,
         w_name: "Artisan Fusion — Anne's art gallery",
