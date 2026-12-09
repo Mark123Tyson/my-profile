@@ -12,7 +12,7 @@ const Hero = () => {
       <div className='hero-content'>
         <p className='hero-eyebrow'>Kampala · Uganda</p>
         <h1 className='hero-name'>Mark <em>Tyson</em></h1>
-        <p className='hero-role'>Research &amp; Analysis <span>◆</span> Web Developer</p>
+        <p className='hero-role'>Research &amp; Data Analysis <span>◆</span> Web Developer</p>
         <p className='hero-lead'>I support students, lecturers and research teams with data analysis, interviews and editing, and I build clean, mobile-friendly websites with React for academics, artists and small businesses.</p>
 
         <div className='hero-actions'>
