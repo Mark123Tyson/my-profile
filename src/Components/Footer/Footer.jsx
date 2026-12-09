@@ -6,7 +6,7 @@ const Footer = () => {
         <div className='footer'>
             <div className="footer-top">
                 <div className="footer-top-left">
-                    <p className="footer-logo">Mark Tyson</p>
+                    <p className="footer-logo">Mark <em>Tyson</em></p>
                     <p>Research assistant, web developer and Computer Science student in Kampala, Uganda.</p>
                 </div>
             </div>

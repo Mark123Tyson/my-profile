@@ -14,7 +14,7 @@
   --gold: #d4af37;
   --gold-light: #e8c766;
   --ink-dark: #0a0e1a;
-  --font-script: 'Dancing Script', 'Brush Script MT', cursive;
+  --font-script: 'Cormorant Garamond', Garamond, Georgia, serif;
   --font-label: 'Bebas Neue', 'Arial Narrow', sans-serif;
   --font-body: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
@@ -344,4 +344,10 @@ body {
   text-justify: inter-word;
   hyphens: auto;
   -webkit-hyphens: auto;
+}
+
+/* Name styling: white "Mark", gold italic "Tyson" */
+.hero-name em, .nav-logo em, .footer-logo em {
+  font-style: italic;
+  color: var(--gold);
 }
