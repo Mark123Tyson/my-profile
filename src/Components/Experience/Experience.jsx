@@ -5,7 +5,17 @@ import theme_pattern from '../../assets/theme_pattern.svg'
 // Leave `when` empty ('') to hide the date on an entry.
 const entries = [
   {
-    when: '',
+    when: 'Aug 2026 – present',
+    title: 'Freelance Research & Data Analyst',
+    who: 'Self-employed, Kampala and remote',
+    context: 'Research and data analysis support for postgraduate researchers in Uganda and abroad.',
+    points: [
+      'Qualitative data analysis for a postgraduate study at the University of Massachusetts Boston: data cleaning, NVivo coding and a findings compendium',
+      'Fieldwork, interview transcription, data analysis and report editing for other postgraduate research projects',
+    ],
+  },
+  {
+    when: 'Jun 2025 – present',
     title: 'Research Assistant',
     who: 'Dr James Kintu (PhD)',
     context: 'PhD research in Global Governance and Human Security, University of Massachusetts Boston (awarded 2026): a qualitative case study of climate change, sugarcane expansion and food security in Busoga. I am named in the published dissertation.',
@@ -16,7 +26,7 @@ const entries = [
     link: { label: 'Read the dissertation on ScholarWorks', href: 'https://scholarworks.umb.edu/doctoral_dissertations/1210' },
   },
   {
-    when: '',
+    when: 'Jan 2025 – present · occasional',
     title: 'Personal & Administrative Assistant (Volunteer)',
     who: 'Dr Tom Alfred Wanyakala, Lecturer in Public Policy, UMI',
     points: [

@@ -329,3 +329,20 @@ body {
   letter-spacing: 6px;
   margin-bottom: 14px;
 }
+
+/* ---------- Justified body text ---------- */
+.hero-lead,
+.about-para p,
+.research-intro p,
+.research-intro li,
+.timeline-context,
+.timeline-item ul li,
+.services-format p,
+.mywork-card p,
+.contact-left p,
+.footer-top-left p {
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
