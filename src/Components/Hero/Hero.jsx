@@ -34,7 +34,7 @@ const Hero = () => {
 
         <ul className='hero-proof'>
           <li>Named in a UMass Boston PhD dissertation</li>
-          <li>NVivo · Taguette · Excel</li>
+          <li>SPSS · NVivo · Excel</li>
           <li>React websites</li>
         </ul>
       </div>
