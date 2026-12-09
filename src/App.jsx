@@ -9,12 +9,13 @@ import Research from './Components/Research/Research'
 import Mywork from './Components/Mywork/Mywork'
 import Contact from './Components/Contact/Contact'
 import Footer from './Components/Footer/Footer'
+import './theme.css'
 
 
 const App = () => {
   // Fade sections in as they scroll into view
   useEffect(() => {
-    const sections = document.querySelectorAll('#about, #experience, #services, #research, #work, #contact')
+    const sections = document.querySelectorAll('#about, #research, #experience, #services, #work, #contact')
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return
     sections.forEach((el) => el.classList.add('reveal'))
     const io = new IntersectionObserver((items) => {
@@ -34,9 +35,9 @@ const App = () => {
       <Navbar />
       <Hero />
       <About />
+      <Research />
       <Experience />
       <Services />
-      <Research />
       <Mywork />
       <Contact />
       <Footer />
