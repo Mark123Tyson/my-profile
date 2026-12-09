@@ -14,7 +14,7 @@
   --gold: #d4af37;
   --gold-light: #e8c766;
   --ink-dark: #0a0e1a;
-  --font-script: 'Great Vibes', 'Brush Script MT', cursive;
+  --font-script: 'Dancing Script', 'Brush Script MT', cursive;
   --font-label: 'Bebas Neue', 'Arial Narrow', sans-serif;
   --font-body: 'Inter', 'Segoe UI', Arial, sans-serif;
 }
@@ -324,8 +324,8 @@ body {
 
 .footer-logo {
   font-family: var(--font-script);
-  font-size: 40px;
-  font-weight: 400;
+  font-size: 34px;
+  font-weight: 600;
   margin-bottom: 14px;
 }
 

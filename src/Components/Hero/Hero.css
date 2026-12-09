@@ -45,8 +45,8 @@
 
 .hero-name {
     font-family: var(--font-script);
-    font-size: 128px;
-    font-weight: 400;
+    font-size: 108px;
+    font-weight: 600;
     line-height: 1.1;
     letter-spacing: 0;
     color: #fff;
@@ -165,7 +165,7 @@
     }
 
     .hero-name {
-        font-size: 78px;
+        font-size: 66px;
     }
 
     .hero-role {
