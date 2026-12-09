@@ -25,7 +25,7 @@ const About = () => {
         <div className="about-right">
           <div className="about-para">
             <p>I'm a BSc Computer Science student, a research assistant and a freelance web developer. In research, I work freelance as a research and data analyst for postgraduate researchers and support doctoral and policy work with data analysis, interviews, presentation slides and editing.</p>
-            <p>Alongside research I build websites with React and host them on Vercel and Netlify, for academics and researchers, artists and small businesses, from the first idea to a live website.</p>
+            <p>Alongside research I build websites with React and host them on Vercel, for academics and researchers, artists and small businesses, from the first idea to a live website.</p>
           </div>
 
           <div className="about-skills">
