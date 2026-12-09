@@ -13,11 +13,14 @@ const Mywork = () => {
       </div>
       <div className="mywork-container">
         {mywork_data.map((work) => (
-          <a className="mywork-card" key={work.w_no} href={work.w_link} target="_blank" rel="noreferrer">
+          <a className={`mywork-card${work.w_no === 0 ? ' mywork-featured' : ''}`} key={work.w_no} href={work.w_link} target="_blank" rel="noreferrer">
             <img src={work.w_img} alt={`Screenshot of ${work.w_name}`} />
-            <h3>{work.w_name}</h3>
-            <p>{work.w_desc}</p>
-            <span>{work.w_tech}</span>
+            <div className="mywork-text">
+              {work.w_no === 0 && <em className="mywork-label">Featured · My own project</em>}
+              <h3>{work.w_name}</h3>
+              <p>{work.w_desc}</p>
+              <span>{work.w_tech}</span>
+            </div>
           </a>
         ))}
       </div>
