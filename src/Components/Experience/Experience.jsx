@@ -53,7 +53,7 @@ const entries = [
     who: 'Self-employed, Kampala',
     points: [
       'Design and build websites for academics, artists and small businesses',
-      'Host, update and fix client sites on Vercel and Netlify',
+      'Host, update and fix client sites on Vercel',
       'Selected work includes my own research platform, The Convergence Chronicles, and sites for Dr James Kintu, Dr Tom Alfred Wanyakala and Artisan Fusion (see Selected Work below)',
     ],
   },

@@ -6,7 +6,7 @@ import profile_img1 from '../../assets/profile_img1.jpg'
 const skillGroups = [
   { label: 'Research', items: ['Qualitative & quantitative analysis', 'SPSS', 'NVivo', 'Taguette', 'Excel', 'Interviews & fieldwork', 'Transcription', 'Editing & proofreading', 'Presentation slides'] },
   { label: 'Web', items: ['HTML & CSS', 'JavaScript', 'React', 'React Router', 'Vite'] },
-  { label: 'Tools', items: ['Git & GitHub', 'Vercel', 'Netlify', 'Firebase'] },
+  { label: 'Tools', items: ['Git & GitHub', 'Vercel', 'Firebase'] },
 ]
 
 const About = () => {

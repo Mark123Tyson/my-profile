@@ -17,7 +17,7 @@ const Services_Data = [
     {
         s_no: "04",
         s_name: "Website updates & fixes",
-        s_desc: "Fixing a broken build, refreshing an old design, making a site work on phones, or putting it live on Vercel or Netlify."
+        s_desc: "Fixing a broken build, refreshing an old design, making a site work on phones, or putting it live on Vercel."
     },
 ]
 
