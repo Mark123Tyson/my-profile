@@ -11,7 +11,7 @@ const entries = [
     context: 'Research and data analysis support for postgraduate researchers in Uganda and abroad.',
     points: [
       'Qualitative data analysis for a postgraduate study at the University of Massachusetts Boston: data cleaning, NVivo coding and a findings compendium',
-      'Quantitative data analysis in SPSS for a master\'s research study',
+      'Quantitative data analysis in SPSS for postgraduate researchers',
       'Fieldwork, interview transcription, data analysis and report editing for other postgraduate research projects',
     ],
   },
