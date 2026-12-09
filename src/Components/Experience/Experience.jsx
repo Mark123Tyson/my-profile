@@ -38,6 +38,16 @@ const entries = [
     ],
   },
   {
+    when: 'Aug 2026 – present · starting up',
+    title: 'Company Secretary',
+    who: 'Heron Consults Company Limited',
+    context: 'A newly registered governance, public policy and development consultancy led by Dr James Kintu. The company is setting up and preparing to bid for its first consultancy assignments.',
+    points: [
+      'Managed company set-up: URA tax registration, statutory documents and bank account preparation',
+      'Maintain company records, draft resolutions and handle filings and correspondence',
+    ],
+  },
+  {
     when: '2025 – present',
     title: 'Freelance Web Developer',
     who: 'Self-employed, Kampala',
