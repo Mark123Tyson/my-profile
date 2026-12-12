@@ -464,3 +464,13 @@ html, body { overflow-x: clip; }
 }
 .contact-left h1 { line-height: 1; margin-top: 0; }
 .contact-left p:first-child { margin-top: 0; }
+
+/* keep content clear of the right edge */
+.timeline { box-sizing: border-box; }
+.about-achievements { gap: 12px; box-sizing: border-box; }
+.about-achievement { min-width: 0; flex: 1 1 0; }
+.about-achievement p { overflow-wrap: anywhere; }
+@media (max-width: 400px) {
+  .about-achievement h1 { font-size: 30px; }
+  .about-achievement p { font-size: 14px; }
+}
