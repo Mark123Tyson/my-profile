@@ -42,7 +42,6 @@ const Contact = () => {
             </div>
             <div className="contact-section">
                 <div className="contact-left">
-                    <h1>Let's talk</h1>
                     <p>
                         Need a website, an update to your current site, or help with research work? Send me a message here or reach me by email, and I'll get back to you.
                     </p>

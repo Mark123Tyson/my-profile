@@ -463,3 +463,4 @@ html, body { overflow-x: clip; }
   .contact-submit { align-self: stretch; text-align: center; }
 }
 .contact-left h1 { line-height: 1; margin-top: 0; }
+.contact-left p:first-child { margin-top: 0; }
