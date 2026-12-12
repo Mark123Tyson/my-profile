@@ -3,6 +3,7 @@ import eos_img from './work/eos.jpg'
 import kintu_img from './work/kintu.jpg'
 import tom_img from './work/tom.jpg'
 import chronicles_img from './work/chronicles.jpg'
+import heron_img from './work/heron.jpg'
 
 const mywork_data = [
     {
@@ -28,6 +29,14 @@ const mywork_data = [
         w_tech: "React · Firebase · Vercel",
         w_img: eos_img,
         w_link: "https://eos-app-iota.vercel.app",
+    },
+    {
+        w_no: 5,
+        w_name: "Heron Consults",
+        w_desc: "Company website for a governance, public policy and development consultancy led by Dr James Kintu: services, expertise, track record, leadership profiles and contact. I also serve as the company's secretary.",
+        w_tech: "React · Vite · Vercel",
+        w_img: heron_img,
+        w_link: "https://heron-consults.vercel.app",
     },
     {
         w_no: 3,

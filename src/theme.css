@@ -394,3 +394,26 @@ body {
   .mywork-featured img { width: 100%; }
   .mywork-featured h3 { font-size: 30px; }
 }
+
+/* ---------- Consistency fixes (Dec 2026) ---------- */
+html, body { overflow-x: clip; }
+
+/* same reading size for body text across sections */
+.services-format p,
+.mywork-card p { font-size: 17px; line-height: 1.7; }
+.mywork-card span { font-size: 13px; }
+
+/* footer: name as a proper signature, short tagline left-aligned */
+.footer-top-left .footer-logo { font-size: 36px; line-height: 1.1; margin-bottom: 10px; color: #fff; }
+.footer-top-left p:not(.footer-logo) { font-size: 16px; line-height: 1.6; text-align: left; max-width: 420px; }
+
+@media (max-width: 768px) {
+  .footer { margin: 40px 24px; gap: 24px; }
+  .footer-top { gap: 0; }
+  .footer-bottom-right { gap: 24px; flex-wrap: wrap; margin-bottom: 20px; }
+  .footer-bottom { gap: 12px; margin-bottom: 30px; }
+
+  /* services 01-06: centre the number and the title on small screens */
+  .services-format h3,
+  .services-format h2 { text-align: center; }
+}
