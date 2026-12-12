@@ -417,3 +417,11 @@ html, body { overflow-x: clip; }
   .services-format h3,
   .services-format h2 { text-align: center; }
 }
+
+/* footer: everything centred */
+.footer-top { justify-content: center; }
+.footer-top-left { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.footer-top-left p:not(.footer-logo) { text-align: center; margin-inline: auto; }
+.footer-bottom { flex-direction: column; align-items: center; justify-content: center; text-align: center; gap: 14px; }
+.footer-bottom-right { justify-content: center; flex-wrap: wrap; }
+@media (max-width: 800px) { .footer-bottom-right { margin-bottom: 0; } }
