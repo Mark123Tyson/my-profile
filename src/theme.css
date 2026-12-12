@@ -474,3 +474,6 @@ html, body { overflow-x: clip; }
   .about-achievement h1 { font-size: 30px; }
   .about-achievement p { font-size: 14px; }
 }
+@media (max-width: 768px) {
+  .timeline-item { padding-right: 14px; box-sizing: border-box; }
+}
