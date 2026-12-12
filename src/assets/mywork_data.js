@@ -33,7 +33,7 @@ const mywork_data = [
     {
         w_no: 5,
         w_name: "Heron Consults",
-        w_desc: "Company website for a governance, public policy and development consultancy led by Dr James Kintu: services, expertise, track record, leadership profiles and contact. I also serve as the company's secretary.",
+        w_desc: "Company website for a governance, public policy and development consultancy led by Dr James Kintu: services, expertise, track record and leadership profiles, with light and dark modes. I also serve as the company's secretary.",
         w_tech: "React · Vite · Vercel",
         w_img: heron_img,
         w_link: "https://heron-consults.vercel.app",
@@ -41,7 +41,7 @@ const mywork_data = [
     {
         w_no: 3,
         w_name: "Dr James Kintu",
-        w_desc: "Academic profile site for a governance and development researcher: experience, research, publications and contact.",
+        w_desc: "Redesigned profile site for a governance and development researcher: expertise, career, research, linked publications and credentials, with light and dark modes.",
         w_tech: "React · Vercel",
         w_img: kintu_img,
         w_link: "https://jamebskintu.vercel.app",
@@ -49,7 +49,7 @@ const mywork_data = [
     {
         w_no: 4,
         w_name: "Dr Tom Alfred Wanyakala",
-        w_desc: "Profile site for a public-policy lecturer and governance consultant: expertise, career, education and publications.",
+        w_desc: "Redesigned profile site for a public-policy lecturer and governance consultant, set in larger, easy-to-read type, with light and dark modes.",
         w_tech: "React · Vite · Vercel",
         w_img: tom_img,
         w_link: "https://tomalfredw.vercel.app",
