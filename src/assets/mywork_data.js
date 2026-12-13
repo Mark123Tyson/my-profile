@@ -4,6 +4,7 @@ import kintu_img from './work/kintu.jpg'
 import tom_img from './work/tom.jpg'
 import chronicles_img from './work/chronicles.jpg'
 import heron_img from './work/heron.jpg'
+import lumen_img from './work/lumen.jpg'
 
 const mywork_data = [
     {
@@ -29,6 +30,14 @@ const mywork_data = [
         w_tech: "React · Firebase · Vercel",
         w_img: eos_img,
         w_link: "https://eos-app-iota.vercel.app",
+    },
+    {
+        w_no: 6,
+        w_name: "Lumen & Lens — studio website template",
+        w_desc: "A ready-made website for photography and videography studios: gallery albums with a full-screen viewer, packages and prices, WhatsApp booking and four colour themes, all set up from one settings file.",
+        w_tech: "React · Vite · Vercel",
+        w_img: lumen_img,
+        w_link: "https://lumen-lens-studio.vercel.app",
     },
     {
         w_no: 5,
