@@ -17,6 +17,7 @@ const Mywork = () => {
             <img src={work.w_img} alt={`Screenshot of ${work.w_name}`} />
             <div className="mywork-text">
               {work.w_no === 0 && <em className="mywork-label">Featured · My own project</em>}
+              {work.w_label && <em className="mywork-label">{work.w_label}</em>}
               <h3>{work.w_name}</h3>
               <p>{work.w_desc}</p>
               <span>{work.w_tech}</span>

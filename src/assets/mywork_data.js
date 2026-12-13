@@ -5,6 +5,7 @@ import tom_img from './work/tom.jpg'
 import chronicles_img from './work/chronicles.jpg'
 import heron_img from './work/heron.jpg'
 import lumen_img from './work/lumen.jpg'
+import stepup_img from './work/stepup.jpg'
 
 const mywork_data = [
     {
@@ -14,6 +15,15 @@ const mywork_data = [
         w_tech: "React · Supabase · TipTap · Vercel",
         w_img: chronicles_img,
         w_link: "https://my-blog-app-eight-plum.vercel.app",
+    },
+    {
+        w_no: 7,
+        w_label: "In development · My own project",
+        w_name: "StepUp Maths",
+        w_desc: "A learning app that spots first-year students struggling with maths early: a quick diagnostic, practice that adapts to each student, weekly checks that explain their reasons, and an AI tutor that gives hints, not answers. Still being developed and tested.",
+        w_tech: "React · Vite · Supabase · Gemini AI · Vercel",
+        w_img: stepup_img,
+        w_link: "https://stepup-maths.vercel.app",
     },
     {
         w_no: 1,
