@@ -1,7 +1,6 @@
 import React from 'react'
 import './About.css'
 import theme_pattern from '../../assets/theme_pattern.svg'
-import profile_img1 from '../../assets/profile_img1.jpg'
 
 const skillGroups = [
   { label: 'Research', items: ['Qualitative & quantitative analysis', 'SPSS', 'NVivo', 'Taguette', 'Excel', 'Interviews & fieldwork', 'Transcription', 'Editing & proofreading', 'Presentation slides'] },
@@ -18,10 +17,6 @@ const About = () => {
       </div>
 
       <div className="about-sections">
-        <div className="about-left">
-          <img src={profile_img1} alt="Mark Tyson Wambette" className='image' />
-        </div>
-
         <div className="about-right">
           <div className="about-para">
             <p>I'm a BSc Computer Science student, a research assistant and a freelance web developer. In research, I work freelance as a research and data analyst for postgraduate researchers and support doctoral and policy work with data analysis, interviews, presentation slides and editing.</p>

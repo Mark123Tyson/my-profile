@@ -477,3 +477,18 @@ html, body { overflow-x: clip; }
 @media (max-width: 768px) {
   .timeline-item { padding-right: 14px; box-sizing: border-box; }
 }
+
+/* About: photo now lives only in the hero, so the text and skills share the width */
+.about-sections .about-right {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 56px;
+  width: 100%;
+  max-width: 1160px;
+  margin-inline: auto;
+  align-items: start;
+}
+.about-sections .about-para p:first-child { margin-top: 0; }
+@media (max-width: 900px) {
+  .about-sections .about-right { grid-template-columns: 1fr; gap: 32px; }
+}
