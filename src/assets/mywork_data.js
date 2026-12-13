@@ -33,8 +33,8 @@ const mywork_data = [
     },
     {
         w_no: 6,
-        w_name: "Lumen & Lens — studio website template",
-        w_desc: "A ready-made website for photography and videography studios: gallery albums with a full-screen viewer, packages and prices, WhatsApp booking and four colour themes, all set up from one settings file.",
+        w_name: "Lumen & Lens — creative studio template",
+        w_desc: "A ready-made website for creative studios: photo and video, graphic design, an on-air radio and podcast room with studio hire, and classes with enrolment. Each room can be switched on or off from one settings file.",
         w_tech: "React · Vite · Vercel",
         w_img: lumen_img,
         w_link: "https://lumen-lens-studio.vercel.app",
