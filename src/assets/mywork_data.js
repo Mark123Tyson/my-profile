@@ -6,6 +6,7 @@ import chronicles_img from './work/chronicles.jpg'
 import heron_img from './work/heron.jpg'
 import lumen_img from './work/lumen.jpg'
 import stepup_img from './work/stepup.jpg'
+import foodportal_img from './work/foodportal.jpg'
 
 const mywork_data = [
     {
@@ -24,6 +25,15 @@ const mywork_data = [
         w_tech: "React · Vite · Supabase · Gemini AI · Vercel",
         w_img: stepup_img,
         w_link: "https://stepup-maths.vercel.app",
+    },
+    {
+        w_no: 8,
+        w_label: "Redo of my diploma final-year project",
+        w_name: "FoodPortal",
+        w_desc: "A rebuild of the restaurant menu portal from my Diploma in IT final-year project at UICT: menus from many restaurants in one place, live stock, one cart across restaurants, a simulated MTN MoMo and Airtel Money checkout, live order tracking, reviews, and dashboards for restaurants and the admin.",
+        w_tech: "React · Vite · Supabase · Vercel",
+        w_img: foodportal_img,
+        w_link: "https://foodportal-ug.vercel.app",
     },
     {
         w_no: 1,
